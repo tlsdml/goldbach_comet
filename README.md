@@ -32,6 +32,17 @@ However, when expressing numbers n such that $n \equiv 1 \pmod{3}$, possible way
 
 This is the main reason behind two bands in the graph and numbers n, $n \equiv 0 \pmod{3}$, having approximately twice as many prime pairs than numbers that are congruent to 1 or 2 when mod 3.  
 
+## Hardy-Littlewood's twin prime conjecture
+
+Goldbach's Comet is also deeply connected to Hardy-Littlewood's twin prime conjecture. Trying to predict the number of ways to represent an even number as the sum of two prime numbers was initial version of Hardy-Littlewood's Conjecture. It is also known as Extended Goldbach's Conjecture.   
+
+
+I did not research much about Hardy-Littlewood's Conjecture for this project but it definitely seemed like an interesting conjecture to look at!
+
 ## Gen AI statement
 
 I have used Gemini and Claude models to help me with brainstorming ideas, refining my explanations, pointing out flaws in my reasonings and understanding, syntax help with code, library references.
+
+## Sources
+
+I used [Wikipedia](https://en.wikipedia.org/wiki/Goldbach%27s_conjecture) page on Goldbach's Conjecture and 
