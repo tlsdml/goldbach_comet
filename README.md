@@ -2,7 +2,7 @@
 
 # Goldbach's Conjecture
 It simply states that every even natural number greater than two can be written as the sum of two prime numbers.  
-Originated from Goldbach's letter and Euler's reply in 1742, it has not been proven yet and remains as one of the most famous unsolved conjecture. 
+Originated from Goldbach's letter and Euler's reply in 1742, it has not been proven yet and remains as a conjecture. 
 Some examples include 8 = 3 + 5, 12 = 5 + 7, 24 = 19 + 5.
 
 ## Weak Conjecture
@@ -34,7 +34,7 @@ This is the main reason behind two bands in the graph and numbers n, $n \equiv 0
 
 ## Hardy-Littlewood's twin prime conjecture
 
-Goldbach's Comet is also deeply connected to Hardy-Littlewood's twin prime conjecture. Trying to predict the number of ways to represent an even number as the sum of two prime numbers was initial version of Hardy-Littlewood's Conjecture. It is also known as Extended Goldbach's Conjecture.   
+Goldbach's Comet is also deeply connected to a conjecture by Hardy and Littlewood that tries to predict the number of ways an even number can be written as the sum of two prime numbers. It is known as Extended Goldbach's Conjecture and is very closely related to Hardy-Littlewood's twin prime conjecture. Twin prime conjecture is also 
 
 
 I did not research much about Hardy-Littlewood's Conjecture for this project but it definitely seemed like an interesting conjecture to look at!
