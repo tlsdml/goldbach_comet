@@ -31,3 +31,6 @@ However, when expressing numbers n such that $n \equiv 1 \pmod{3}$, possible way
 
 This is the main reason behind two bands in the graph and numbers n, $n \equiv 0 \pmod{3}$, having approximately twice as many prime pairs than numbers that are congruent to 1 or 2 when mod 3.  
 
+## Gen AI statement
+
+I have used Gemini and Claude models to help me with refining my explanations, pointing out flaws in my reasonings and understanding, syntax help with code, library help with code, and 
