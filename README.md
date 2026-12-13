@@ -16,8 +16,8 @@ An algorithm to find all prime numbers up until given limit.
 It's implemented in goldbach.py file as "find_primes" function.  
 
 ## Mod 3
-Observing Goldbach's Comet, there exists two bands of scattered dots that form a comet-like shape.  
+Observing Goldbach's Comet, there appear two bands of scattered dots that form a comet-like shape.  
 This can be explained with modular congruence 3 operation on n. While complete explanation involves complex formulas and theorems, intuitive explanation is addition being well-defined operation in modular congruences.  
-Dots in upper band with higher number of ways that each n can be written as the sum of two prime numbers have n congruent to 0 mod 3.  
-In contrast, data points in lower band with comparatively lower number of ways are congruent to 1 or 2 in modular 3 congruence.  
-Since addition is well defined, when expressing numbers that have remainder of zero mod 3, it can split into two numbers which have 1
+Dots in upper band with higher number of two prime pairs have n congruent to 0 mod 3. In contrast, data points in lower band with comparatively lower number of two prime pairs are congruent to 1 or 2 in modular 3 congruence.  
+Since addition is well defined, when expressing numbers n such that $n \equiv 0 \pmod{3}$, it can split into two numbers p and q such that $p \equiv 1 \pmod{3}$ and $q \equiv 2 \pmod{3}$ or vice versa.  
+However, when expressing numbers n such that $n \equiv 1$ or 
