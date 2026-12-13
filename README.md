@@ -3,6 +3,7 @@
 # Goldbach's Conjecture
 It simply states that every even natural number greater than two can be written as the sum of two prime numbers.  
 Originated from Goldbach's letter and Euler's reply in 1742, it has not been proven yet and remains as one of the most famous unsolved conjecture. 
+Some examples include 8 = 3 + 5, 12 = 6 + 6, 24 = 19 + 5.
 
 ## Weak Conjecture
 There's also a weak version of Goldbach's conjecture, suggesting that every odd integer greater than five can be written as sum of three prime numbers.  This has been proven in 2013
@@ -17,11 +18,10 @@ It's implemented in goldbach.py file as "find_primes" function.
 
 ## Mod 3
 Observing Goldbach's Comet, there appear two bands of scattered dots that form a comet-like shape.  
-This can be explained with modular congruence 3 operation on n. While complete explanation involves complex formulas and theorems, intuitive explanation is addition being well-defined operation in modular congruences.  
+This can be explained reducing n modulo 3. While complete explanation involves complex formulas and theorems, intuitive explanation is that addition is well-defined operation in modular congruences.  
 
-Dots in upper band with higher number of two prime pairs have n congruent to 0 mod 3. In contrast, data points in lower band with comparatively lower number of two prime pairs are congruent to 1 or 2 in modular 3 congruence.  
+Dots in upper band with higher number of two prime pairs have n congruent to 0 mod 3. In contrast, data points in lower band with comparatively lower number of two prime pairs are congruent to either 1 or 2 in modular 3 congruence.  
 
-Since addition is well defined, when expressing numbers n such that $n \equiv 0 \pmod{3}$, it can be split into two numbers p and q such that $p \equiv 1 \pmod{3}$ and $q \equiv 2 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 1 \pmod{3}$.  
+Since addition is well defined, when expressing numbers n such that $n \equiv 0 \pmod{3}$, it can be split into two numbers p and q such that $p \equiv 1 \pmod{3}$ and $q \equiv 2 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 1 \pmod{3}$. As demonstrated in 
 However, when expressing numbers n such that $n \equiv 1 \pmod{3}$, possible ways to split it is $p \equiv 1 \pmod{3}$ and $q \equiv 0 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 2 \pmod{3}$. But $q \equiv 0 \pmod{3}$ implies that q is, by definition, not a prime number except for one example being q = 3. Therefore, even natural numbers n congruent to 1 or 2 mod 3 only have half of possible two prime pairs when numbers n congruent to 0 mod 3 can have full prime pairs.  
 
-## 
