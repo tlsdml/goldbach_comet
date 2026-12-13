@@ -1,4 +1,4 @@
-![Goldbach's Comet](output/goldbach's\_comet.png)
+![Goldbach's Comet](output/goldbach's_comet.png)
 
 # Goldbach's Conjecture
 It simply states that every even natural number greater than two can be written as the sum of two prime numbers.  
@@ -26,5 +26,8 @@ Dots in upper band with higher number of two prime pairs have n congruent to 0 m
 Since addition is well defined, when expressing numbers n such that $n \equiv 0 \pmod{3}$, it can be split into two numbers p and q such that $p \equiv 1 \pmod{3}$ and $q \equiv 2 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 1 \pmod{3}$. As demonstrated in "preprocess" function in goldbach.py file as well, finding a prime pair follows a process of first going through prime numbers that are less than or equal to $(n/2)$. Then, we check if complement of those primes are also prime. So in this case, we're going through all primes that are congruent to 1 mod 3, which have complements that are congruent to 2 mod 3. Vice versa, find all primes congruent to 2 mod 3, which have complements that are congruent to 1 mod 3.  
 
 
-However, when expressing numbers n such that $n \equiv 1 \pmod{3}$, possible ways to split it is $p \equiv 1 \pmod{3}$ and $q \equiv 0 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 2 \pmod{3}$. But $q \equiv 0 \pmod{3}$ implies that q is, by definition, not a prime number except for only one exception being q = 3. Similarly, when expressing numbers n such that $n \equiv 2 \pmod{3}$, they can be split into $p \equiv 1 \pmod{3}$ and $q \equiv 1 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 0 \pmod{3}$ or its vice versa. p or q being congruent to 0 automatically drops except for one case being exactly 3. Therefore, when calculating two prime pairs for numbers n such that $n \equiv 1 \pmod{3}$ and $n \equiv 2 \pmod{3}$, roughly half of the possible primes can make up a pair while numbers n such that $n \equiv 0 \pmod{3}$ can form pairs with all qualifying prime numbers.  
+However, when expressing numbers n such that $n \equiv 1 \pmod{3}$, possible ways to split it is $p \equiv 1 \pmod{3}$ and $q \equiv 0 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 2 \pmod{3}$. But $q \equiv 0 \pmod{3}$ implies that q is, by definition, not a prime number except for only one exception being q = 3. Similarly, when expressing numbers n such that $n \equiv 2 \pmod{3}$, they can be split into $p \equiv 1 \pmod{3}$ and $q \equiv 1 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 0 \pmod{3}$ or its vice versa. p or q being congruent to 0 automatically drops except for one case being exactly 3. Therefore, when calculating two prime pairs for numbers n such that $n \equiv 1 \pmod{3}$ and $n \equiv 2 \pmod{3}$, roughly half of the possible primes survive to possibly make a pair while numbers n such that $n \equiv 0 \pmod{3}$ don't rule out any prime numbers from making a pair with another prime number.  
+
+
+This is the main reason behind two bands in the graph and numbers n, $n \equiv 0 \pmod{3}$, having approximately twice as many prime pairs than numbers that are congruent to 1 or 2 when mod 3.  
 
