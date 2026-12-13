@@ -45,4 +45,4 @@ I have used Gemini and Claude models to help me with brainstorming ideas, refini
 
 ## Sources
 
-I used [Wikipedia](https://en.wikipedia.org/wiki/Goldbach%27s_conjecture) page on Goldbach's Conjecture and 
+I used [Wikipedia](https://en.wikipedia.org/wiki/Goldbach%27s_conjecture) page on Goldbach's Conjecture mainly. I also thought this [YouTube shorts](https://www.youtube.com/shorts/IGBrJj6mQh4) video helped me a lot in visualizing and understanding the problem. 
