@@ -22,6 +22,8 @@ This can be explained reducing n modulo 3. While complete explanation involves c
 
 Dots in upper band with higher number of two prime pairs have n congruent to 0 mod 3. In contrast, data points in lower band with comparatively lower number of two prime pairs are congruent to either 1 or 2 in modular 3 congruence.  
 
-Since addition is well defined, when expressing numbers n such that $n \equiv 0 \pmod{3}$, it can be split into two numbers p and q such that $p \equiv 1 \pmod{3}$ and $q \equiv 2 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 1 \pmod{3}$. As demonstrated in 
+Since addition is well defined, when expressing numbers n such that $n \equiv 0 \pmod{3}$, it can be split into two numbers p and q such that $p \equiv 1 \pmod{3}$ and $q \equiv 2 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 1 \pmod{3}$. As demonstrated in "preprocess" function in goldbach.py file as well, finding a prime pair follows a process of first going through prime numbers that are less than or equal to $(n/2)$. Then, we check if complement of those primes are also prime. So in this case, we're going through all primes that are congruent to 1 mod 3, which have complements that are congruent to 2 mod 3. Vice versa, find all primes congruent to 2 mod 3, which have complements that are congruent to 1 mod 3.  
+
+
 However, when expressing numbers n such that $n \equiv 1 \pmod{3}$, possible ways to split it is $p \equiv 1 \pmod{3}$ and $q \equiv 0 \pmod{3}$ or $p \equiv 2 \pmod{3}$ and $q \equiv 2 \pmod{3}$. But $q \equiv 0 \pmod{3}$ implies that q is, by definition, not a prime number except for one example being q = 3. Therefore, even natural numbers n congruent to 1 or 2 mod 3 only have half of possible two prime pairs when numbers n congruent to 0 mod 3 can have full prime pairs.  
 
