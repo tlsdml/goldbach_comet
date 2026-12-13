@@ -20,6 +20,7 @@ It's implemented in goldbach.py file as "find_primes" function.
 Observing Goldbach's Comet, there appear to be two bands of scattered dots that form a comet-like shape.  
 This can be explained reducing n modulo 3. While complete explanation involves complex formulas and theorems, intuitive explanation is that addition is well-defined operation in modular congruences.  
 
+
 Dots in upper band with higher number of two prime pairs have n congruent to 0 mod 3. In contrast, data points in lower band with comparatively lower number of two prime pairs are congruent to either 1 or 2 in modular 3 congruence. It is important to understand that every prime number is congruent to either 1 or 2 when reduced by modulo 3, roughly distributed in half.  
 
 
@@ -33,4 +34,4 @@ This is the main reason behind two bands in the graph and numbers n, $n \equiv 0
 
 ## Gen AI statement
 
-I have used Gemini and Claude models to help me with refining my explanations, pointing out flaws in my reasonings and understanding, syntax help with code, library help with code, and 
+I have used Gemini and Claude models to help me with brainstorming ideas, refining my explanations, pointing out flaws in my reasonings and understanding, syntax help with code, library references.
