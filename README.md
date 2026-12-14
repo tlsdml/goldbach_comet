@@ -39,6 +39,10 @@ Goldbach's Comet is also deeply connected to a conjecture by Hardy and Littlewoo
 
 I did not research much about Hardy-Littlewood's Conjecture for this project but it definitely seemed like an interesting conjecture to look at!
 
+## Instructions
+
+Install source code, you can change the given limit 'n' for Goldbach's Comet plot image in visuals.py file. I used 50,000, if it gets too big, it might take some time to run.
+
 ## Gen AI statement
 
 I have used Gemini and Claude models to help me with brainstorming ideas, refining my explanations, pointing out flaws in my reasonings and understanding, syntax help with code, library references.
